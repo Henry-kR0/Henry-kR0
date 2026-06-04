@@ -1,0 +1,31 @@
+.Willy{
+     background-color: beige;
+    font-family: sans-serif;
+    padding: 30px;
+}
+
+.CallMe{
+    text-align: center;
+    background-color: coral;
+    color: black;
+    padding: 30px;
+    font-family:monospace;
+}
+
+.Taki{
+    text-align: center;
+    font-family: monospace;
+}
+
+.Callof{
+    text-align: center;
+    font-family: monospace;
+}
+
+.Fot{
+     background-color: coral;
+    color: black;
+    text-align: center;
+    padding: 30px;
+    font-family: sans-serif;
+}

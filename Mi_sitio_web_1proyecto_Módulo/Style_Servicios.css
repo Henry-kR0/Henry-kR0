@@ -1,0 +1,29 @@
+/* Fondo de la página */
+.bobo{
+    background-color: cornsilk;
+    font-family:sans-serif;
+}
+
+/* Título principal */
+.Principal{
+    text-align: center;
+}
+
+/* Tarjetas de servicios */
+.tarjetas{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    font-family: monospace;
+}
+
+/* Tarjetas */
+.Servicios{
+    width: 350px;
+    background-color: coral;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+

@@ -1,0 +1,32 @@
+/* Fondo general */
+.Main{
+    background-color: beige;
+    font-family: Arial;
+    text-align: center;
+}
+
+/* Contenedor de contactos */
+.Contactos{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Tarjetas */
+nav,
+.face{
+    background-color: white;
+    width: 250px;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+/* Imágenes */
+img{
+    width: 80px;
+}
+
+.grande{
+    width: 500px;
+}

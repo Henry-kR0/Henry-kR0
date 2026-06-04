@@ -1,0 +1,101 @@
+/* Estilo general de toda la página */
+.body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: beige;
+    color: #222;
+}
+
+/* Encabezado principal */
+.encabezado {
+    background-color: coral;
+    color: black;
+    text-align: center;
+    padding: 30px;
+    font-family: sans-serif;
+}
+
+/* Menú de navegación */
+.menu {
+    background-color: cornsilk;
+    text-align: center;
+    padding: 15px;
+    font-family: sans-serif;
+}
+
+/* Enlaces del menú */
+.menu a {
+    color: black;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    font-family: monospace;
+}
+
+/* Efecto al pasar el cursor sobre los enlaces */
+.menu a:hover {
+    text-decoration: underline;
+}
+
+/* Contenedor general de la página */
+.contenedor {
+    width: 90%;
+    margin: 20px auto;
+    display: flex;
+    gap: 20px;
+    font-family: monospace;
+}
+
+/* Área principal del contenido */
+.contenido-principal {
+    flex: 3;
+    font-family: sans-serif;
+}
+
+/* Barra lateral */
+.barra-lateral {
+    flex: 1;
+    background-color: coral;
+    padding: 20px;
+    border-radius: 8px;
+    font-family: monospace;
+}
+
+/* Secciones de contenido */
+.seccion {
+    background-color: cornsilk;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    font-family: monospace;
+}
+
+/* Contenedor de tarjetas */
+.tarjetas {
+    display: flex;
+    gap: 15px;
+    font-family: sans-serif;
+}
+
+/* Cada tarjeta individual */
+.tarjeta {
+    background-color: coral;
+    padding: 15px;
+    border-radius: 8px;
+    flex: 1;
+    font-family: sans-serif;
+}
+
+/* Títulos secundarios */
+h2 {
+    color: blue;
+}
+
+/* Pie de página */
+.pie {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-family: sans-serif;
+}
