@@ -6,14 +6,15 @@ Bienvenido a mi perfil de GitHub. Aquí documentaré mi proceso de aprendizaje d
 Soy estudiante de desarrollo de software con un gran interés en la creación de aplicaciones, sus códigos, entender como funcionan y como desarrollarlos.
 
 ## 😳 Tecnologías que estoy aprendiendo
--HTML
--CSS
--JavaScript
--DOM
--Bootstrap
--Diseño Responsive
--Git
--GitHub
+
+- HTML
+- CSS
+- JavaScript
+- DOM
+- Bootstrap
+- Diseño Responsive
+- Git
+- GitHub
 
 ## 😎 Proyecto actual
 Actualmente estoy aprendiendo a publicar páginas web utilizando GitHub Pages y a diseñar titulos con perfiles.
