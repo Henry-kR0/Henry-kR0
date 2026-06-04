@@ -1,16 +1,24 @@
-## Hi there 👋
+# 👋 ¡Hola! Yo soy Emmanuel
+Un estudiante de: Desarrollo de Software
+Bienvenido a mi perfil de GitHub. Aquí documentaré mi proceso de aprendizaje durante este año. Mis prácticas y proyectos relacionados con el desarrollo web.
 
-<!--
-**Henry-kR0/Henry-kR0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+##👨‍💻 Sobre mí
+Soy estudiante de desarrollo de software con un gran interés en la creación de aplicaciones, sus códigos, entender como funcionan y como desarrollarlos.
 
-Here are some ideas to get you started:
+## 😳 Tecnologías que estoy aprendiendo
+-HTML
+-CSS
+-JavaScript
+-DOM
+-Bootstrap
+-Diseño Responsive
+-Git
+-GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 😎 Proyecto actual
+Actualmente estoy aprendiendo a publicar páginas web utilizando GitHub Pages y a diseñar titulos con perfiles.
+
+## 🏁 Meta técnica
+Desarrollar sitios web funcionables, compartibles con otros dispositivos, con buena interfaz, que tenga calidad y que pueda cumplir con las necesidades del usuario.
+
+***⭐ Gracias por visitar mi perfil.***
