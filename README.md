@@ -2,7 +2,7 @@
 Un estudiante de: Desarrollo de Software
 Bienvenido a mi perfil de GitHub. Aquí documentaré mi proceso de aprendizaje durante este año. Mis prácticas y proyectos relacionados con el desarrollo web.
 
-##👨‍💻 Sobre mí
+## 👨‍💻 Sobre mí
 Soy estudiante de desarrollo de software con un gran interés en la creación de aplicaciones, sus códigos, entender como funcionan y como desarrollarlos.
 
 ## 😳 Tecnologías que estoy aprendiendo
