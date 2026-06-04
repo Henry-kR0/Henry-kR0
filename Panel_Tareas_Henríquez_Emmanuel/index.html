@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Panel de Seguimiento de Tareas</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="contenedor">
+
+    <h1>Panel de Seguimiento de Tareas</h1>
+
+    <p class="descripcion">
+            Esta es una herramienta para registrar y organizar tareas de un proyecto web.
+     </p>
+
+     <!-- FORMULARIO -->
+     <div class="formulario">
+
+        <!-- TAREA -->
+         <input type="text" id="tarea" placeholder="Nombre de la tarea">
+
+        <!-- RESPONSABLE -->
+        <select id="responsable">
+
+     <option value=""disabled selected>Docente</option>
+
+                <option value="GLORIA YESSNIA MARMOL DE MUÑOZ">
+                    GLORIA YESSNIA MARMOL DE MUÑOZ
+                </option>
+
+                <option value="BILL RENE ESCOBAR SORIANO">
+                    BILL RENE ESCOBAR SORIANO
+                </option>
+
+                <option value="JUAN CARLOS CASTRO BELTRAN">
+                    JUAN CARLOS CASTRO BELTRAN
+                </option>
+
+                <option value="Emerson Bladimir Mártir García">
+                    Emerson Bladimir Mártir García
+                </option>
+
+                <option value="Lucila Estefani Hernández Arteaga">
+                    Lucila Estefani Hernández Arteaga
+                </option>
+
+                <option value="Steffany Giselle Flores Meléndez">
+                    Steffany Giselle Flores Meléndez
+                </option>
+
+                <option value="MARGARITA DEL CARMEN LOPEZ DE CAMPOS">
+                    MARGARITA DEL CARMEN LOPEZ DE CAMPOS
+                </option>
+
+            </select>
+
+            <!-- PRIORIDAD -->
+            <select id="prioridad">
+
+                <option value="" disabled selected>
+                    Seleccione prioridad
+                </option>
+
+                <option value="Alta">Alta</option>
+                <option value="Media">Media</option>
+                <option value="Baja">Baja</option>
+
+            </select>
+
+            <!-- BOTÓN -->
+            <button id="btnAgregar">Agregar tarea</button>
+
+            <!-- BOTÓN DE LIMPIEZA-->
+
+            <button id="btnLimpiar">Limpiar tabla</button>
+
+        </div>
+
+        <!-- MENSAJE -->
+        <div id="mensaje"></div>
+
+        <!-- TABLA -->
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Tarea</th>
+                    <th>Responsable</th>
+                    <th>Prioridad</th>
+                    <th>Estado</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="tablaTareas">
+            </tbody>
+        </table>
+
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
